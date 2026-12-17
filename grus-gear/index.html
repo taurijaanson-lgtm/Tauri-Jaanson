@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grus gear</title>
-<meta name="claude:search" content="Grus gear is a motocross and enduro gear webshop with a lumberjack workwear look: buffalo check flannel, waxed canvas, woven labels and a pine tree line. Shoppers browse jerseys, pants, gloves, helmets, boots and goggles, switch colourways, pick sizes, build a discounted riding kit and use a slide-out cart. It resembles an MX apparel store crossed with a heritage workwear brand.">
+<meta name="claude:search" content="Grus gear is a small motocross and enduro webshop with a lumberjack workwear look: buffalo check flannel, waxed canvas, woven labels and a pine tree line. It sells five pieces, a riding shirt, pants, hoodie, gloves and beanie; shoppers switch colourways, pick sizes, build a discounted riding kit and use a slide-out cart. It resembles an MX apparel store crossed with a heritage workwear brand.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -41,12 +41,9 @@ nav.main{display:flex;gap:4px;flex:1;overflow-x:auto;scrollbar-width:none}
 nav.main a{flex:none;padding:10px 10px;text-decoration:none;font-weight:600;font-size:15px;border-radius:3px}
 nav.main a:hover{background:#ffffff14}
 .tools{display:flex;gap:8px;align-items:center}
-.search{position:relative}
-.search input{width:190px;height:40px;border-radius:3px;border:1px solid #ffffff33;background:#ffffff10;color:var(--chalk);padding:0 12px;font-size:16px}
-.search input::placeholder{color:#cfc4b0}
 .cartbtn{position:relative;height:44px;min-width:44px;border:0;background:var(--red);color:#fff;border-radius:3px;padding:0 14px;font-weight:700;display:flex;align-items:center;gap:8px}
 .cartbtn b{background:var(--chalk);color:var(--blk);border-radius:20px;min-width:22px;height:22px;display:grid;place-items:center;font-size:13px}
-@media(max-width:900px){.search{display:none}.bar{flex-wrap:wrap;gap:6px 14px;padding-block:10px}nav.main{order:3;flex-basis:100%}}
+@media(max-width:900px){.bar{flex-wrap:wrap;gap:6px 14px;padding-block:10px}nav.main{order:3;flex-basis:100%}}
 
 /* hero */
 .hero{position:relative;color:var(--chalk);background-color:var(--red);
@@ -67,22 +64,14 @@ background-size:auto,96px 96px,96px 96px}
 .pines{position:absolute;left:0;right:0;bottom:-1px;height:90px;display:block;width:100%}
 @media(max-width:820px){.hero .wrap{grid-template-columns:1fr;padding-bottom:100px}.stage{order:-1}.stage .big{width:min(78%,340px)}}
 
-/* categories */
-.cats{padding-block:40px 8px}
-.catrow{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
-.cat{background:var(--card);border:0;border-radius:3px;padding:12px 8px 14px;text-align:center;font-weight:600;font-size:15px}
-.cat svg{width:100%;max-width:90px;aspect-ratio:1;display:block;margin:0 auto 4px}
-.cat:hover,.cat[aria-pressed=true]{background:var(--blk);color:var(--chalk)}
-@media(max-width:900px){.catrow{grid-template-columns:repeat(4,minmax(0,1fr))}}
-
 /* shop */
 section{padding:56px 0}
 .head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
 .head p{margin:8px 0 0;color:var(--mute);max-width:60ch}
-.ctrl{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 select{height:44px;border:1px solid var(--line);border-radius:3px;background:var(--bg);padding:0 10px;font-size:16px}
-.count{color:var(--mute);font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:24px 18px}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px 18px}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{scroll-margin-top:96px}.card:target .pic{box-shadow:0 0 0 3px var(--red)}
 .card{display:flex;flex-direction:column}
 .pic{position:relative;background:var(--card);border-radius:3px;aspect-ratio:1;display:grid;place-items:center;overflow:hidden}
 .pic svg{width:82%;height:82%}
@@ -218,7 +207,6 @@ body.cart-open .drawer{transform:none;visibility:visible;box-shadow:-10px 0 30px
     </a>
     <nav class="main" aria-label="Shop categories" id="nav"></nav>
     <div class="tools">
-      <label class="search"><span class="sr">Search gear</span><input id="q" type="search" placeholder="Search gear"></label>
       <button class="cartbtn" id="openCart" aria-label="Open cart">Cart <b id="cnt">0</b></button>
     </div>
   </div>
@@ -229,40 +217,30 @@ body.cart-open .drawer{transform:none;visibility:visible;box-shadow:-10px 0 30px
     <div class="wrap">
       <div class="slab">
         <h1>Motocross gear cut like workwear.</h1>
-        <p>Grus makes jerseys, pants, gloves and boots for enduro and motocross riders who spend their weekends deep in the forest. Heavy where you hit the ground, light where you sweat, and built to last more than one season of roots and ruts.</p>
+        <p>Grus makes five pieces for enduro and motocross riders who spend their weekends deep in the forest. A riding shirt, pants, a hoodie, gloves and a beanie. Heavy where you hit the ground, light where you sweat, and built to last more than one season of roots and ruts.</p>
         <div class="row">
-          <a class="btn solid" href="#shop">Shop the 27 collection</a>
+          <a class="btn solid" href="#shop">Shop all five pieces</a>
           <a class="btn light" href="#kit">Build a kit</a>
         </div>
       </div>
       <div class="stage">
         <div class="big" id="heroArt"></div>
-        <div class="tag"><span>Timber jersey</span><b>Buffalo red</b><span>€69</span></div>
+        <div class="tag"><span>Timber shirt</span><b>Buffalo red</b><span>€69</span></div>
       </div>
     </div>
     <svg class="pines" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true" id="pines"></svg>
-  </div>
-
-  <div class="wrap cats">
-    <div class="catrow" id="cats"></div>
   </div>
 
   <section id="shop">
     <div class="wrap">
       <div class="head">
         <div>
-          <h2 id="shopTitle">The 27 collection</h2>
-          <p>Every piece comes in at least two colourways. Pick a colour on the card, then choose your size to add it to the cart.</p>
-        </div>
-        <div class="ctrl">
-          <span class="count" id="count"></span>
-          <label><span class="sr">Sort</span>
-            <select id="sort"><option value="feat">Featured</option><option value="lo">Price, low to high</option><option value="hi">Price, high to low</option><option value="az">Name</option></select>
-          </label>
+          <h2>The five pieces</h2>
+          <p>Everything Grus makes, and nothing more. Every piece comes in three colourways that match each other, so you can mix any of them into one kit.</p>
         </div>
       </div>
       <div class="grid" id="grid"></div>
-      <p class="note">Sample catalogue: product names, prices and colourways are placeholders for the Grus range.</p>
+      <p class="note">Sample catalogue: prices and colourways are placeholders until the final Grus range is set.</p>
     </div>
   </section>
 
@@ -271,13 +249,13 @@ body.cart-open .drawer{transform:none;visibility:visible;box-shadow:-10px 0 30px
       <div class="lineup" id="lineup"></div>
       <div>
         <h2>Build your riding kit</h2>
-        <p>Jersey, pants and gloves in one matching colourway. Buy them together and the whole kit is 15% off.</p>
+        <p>Shirt, pants and gloves in one matching colourway. Buy them together and the whole kit is 15% off.</p>
         <fieldset>
           <legend>Colourway</legend>
           <div class="choices" id="kitColor"></div>
         </fieldset>
         <div class="sel">
-          <label>Jersey size<select id="kJ"></select></label>
+          <label>Shirt size<select id="kJ"></select></label>
           <label>Pants waist<select id="kP"></select></label>
           <label>Glove size<select id="kG"></select></label>
         </div>
@@ -297,7 +275,7 @@ body.cart-open .drawer{transform:none;visibility:visible;box-shadow:-10px 0 30px
   <section id="sizes" style="padding-top:0">
     <div class="wrap split">
       <div>
-        <div class="head"><div><h2>Size guide</h2><p>Measure over a base layer. Between sizes? Size up if you ride with a roost guard under the jersey.</p></div></div>
+        <div class="head"><div><h2>Size guide</h2><p>Measure over a base layer. Between sizes? Size up if you ride with a roost guard under the shirt.</p></div></div>
         <table class="stack">
           <thead><tr><th>Size</th><th>Chest (cm)</th><th>Waist (cm)</th><th>Pants size</th></tr></thead>
           <tbody id="sizeRows"></tbody>
@@ -331,7 +309,7 @@ body.cart-open .drawer{transform:none;visibility:visible;box-shadow:-10px 0 30px
         <p style="margin:0;max-width:36ch">Motocross and enduro gear with a workwear soul. Designed for forest trails, built for every season.</p>
       </div>
       <div><h3>Shop</h3><ul id="fShop"></ul></div>
-      <div><h3>Help</h3><ul><li><a href="#sizes">Size guide</a></li><li><a href="#sizes">Shipping and returns</a></li><li><a href="#sizes">Crash replacement</a></li><li><a href="#sizes">Warranty</a></li></ul></div>
+      <div><h3>Help</h3><ul><li><a href="#sizes">Size guide</a></li><li><a href="#sizes">Shipping and returns</a></li><li><a href="#sizes">Care guide</a></li><li><a href="#sizes">Warranty</a></li></ul></div>
       <div><h3>Company</h3><ul><li><a href="#top">About Grus</a></li><li><a href="#top">Dealers</a></li><li><a href="#top">Team riders</a></li><li><a href="#top">Contact</a></li></ul></div>
     </div>
     <div class="legal"><span>© 2026 Grus gear</span><span>Visa, Mastercard, PayPal, Klarna and bank link accepted at checkout</span></div>
@@ -358,24 +336,14 @@ const C={
   red:{n:'Buffalo red',a:'#b1221b',b:'#16130f',p:1},
   spruce:{n:'Spruce',a:'#2b4a39',b:'#c8a96a',p:1},
   canvas:{n:'Canvas',a:'#c8a96a',b:'#3a2e22'},
-  blaze:{n:'Blaze',a:'#e35a1c',b:'#16130f'},
-  bark:{n:'Bark',a:'#5a4632',b:'#16130f'},
-  black:{n:'Black',a:'#26221d',b:'#b1221b'}
+  blaze:{n:'Blaze',a:'#e35a1c',b:'#16130f'}
 };
-const SZ={wear:['XS','S','M','L','XL','XXL'],pants:['28','30','32','34','36','38'],boot:['40','41','42','43','44','45','46','47'],helm:['XS','S','M','L','XL'],one:['One size']};
-const CATS=[['jersey','Jerseys'],['pants','Pants'],['gloves','Gloves'],['helmet','Helmets'],['boots','Boots'],['goggles','Goggles'],['chest','Protection'],['beanie','Casual']];
+const SZ={wear:['XS','S','M','L','XL','XXL'],pants:['28','30','32','34','36','38'],one:['One size']};
 const P=[
- {id:'timber-jersey',n:'Timber jersey',t:'jersey',pr:69,c:['red','spruce','blaze'],s:'wear',d:'Flannel-look race jersey, vented sleeves',b:'New'},
+ {id:'timber-jersey',n:'Timber shirt',t:'jersey',pr:69,c:['red','spruce','blaze'],s:'wear',d:'Flannel-look riding shirt, vented sleeves',b:'Kit deal'},
  {id:'sawmill-pants',n:'Sawmill pants',t:'pants',pr:189,c:['red','spruce','canvas'],s:'pants',d:'Cordura knees, ratchet closure',b:'Kit deal'},
- {id:'hatchet-gloves',n:'Hatchet gloves',t:'gloves',pr:39,c:['red','spruce','blaze'],s:'wear',d:'Single-layer palm, silicone grip'},
- {id:'ridgeback-helmet',n:'Ridgeback helmet',t:'helmet',pr:449,c:['red','spruce','black'],s:'helm',d:'ECE 22.06, carbon composite shell',b:'New'},
- {id:'logger-boots',n:'Logger boots',t:'boots',pr:529,c:['bark','black','canvas'],s:'boot',d:'Hinged ankle, replaceable sole'},
- {id:'clearcut-goggles',n:'Clearcut goggles',t:'goggles',pr:79,c:['blaze','spruce','red'],s:'one',d:'Anti-fog lens, tear-off ready'},
- {id:'timber-lite',n:'Timber Lite jersey',t:'jersey',pr:59,c:['canvas','blaze'],s:'wear',d:'Mesh summer jersey for hot enduros'},
- {id:'backcountry-pants',n:'Backcountry pants',t:'pants',pr:219,c:['canvas','spruce'],s:'pants',d:'Enduro cut, zip vents, cargo pocket'},
- {id:'bark-chest',n:'Bark chest protector',t:'chest',pr:159,c:['black','bark'],s:'wear',d:'Level 2 back plate, low profile'},
- {id:'felling-gloves',n:'Felling gloves',t:'gloves',pr:49,c:['canvas','black'],s:'wear',d:'Insulated winter gloves, waterproof'},
- {id:'sapling-jersey',n:'Sapling youth jersey',t:'jersey',pr:45,c:['red','blaze'],s:'wear',d:'Youth fit, same fabric as Timber'},
+ {id:'woodpile-hoodie',n:'Woodpile hoodie',t:'hoodie',pr:89,c:['red','spruce','canvas'],s:'wear',d:'Heavy fleece, flannel-lined hood',b:'New'},
+ {id:'hatchet-gloves',n:'Hatchet gloves',t:'gloves',pr:39,c:['red','spruce','blaze'],s:'wear',d:'Single-layer palm, silicone grip',b:'Kit deal'},
  {id:'woodline-beanie',n:'Woodline beanie',t:'beanie',pr:29,c:['red','spruce','blaze'],s:'one',d:'Merino blend, woven label'}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
@@ -393,10 +361,7 @@ function art(t,key){
    jersey:`<path d="M62 36 86 28Q100 42 114 28L138 36 176 66 160 96 142 84V176H58V84L40 96 24 66Z" fill="${F}"/><path d="M62 36 86 28Q100 42 114 28L138 36 152 48Q100 60 48 48Z" fill="${b}"/><path d="M50 52Q100 64 150 52" ${st}/><path d="M24 66 40 96 50 89 33 60Z" fill="${b}"/><path d="M176 66 160 96 150 89 167 60Z" fill="${b}"/><rect x="58" y="166" width="84" height="10" fill="${b}"/>${lab(76,96,48,22,15)}`,
    pants:`<path d="M56 30H144L152 66 142 178H110L100 88 90 178H58L48 66Z" fill="${F}"/><rect x="56" y="30" width="88" height="14" fill="${b}"/><path d="M58 47H142" ${st}/><path d="M53 108H89L87 140H56Z" fill="${b}"/><path d="M111 108H147L144 140H113Z" fill="${b}"/>${lab(116,52,22,10,0)}`,
    gloves:`<rect x="70" y="40" width="16" height="70" rx="8" fill="${F}"/><rect x="88" y="30" width="16" height="70" rx="8" fill="${F}"/><rect x="106" y="32" width="16" height="70" rx="8" fill="${F}"/><rect x="124" y="46" width="16" height="66" rx="8" fill="${F}"/><rect x="40" y="96" width="16" height="54" rx="8" transform="rotate(-35 48 123)" fill="${F}"/><rect x="66" y="78" width="78" height="80" rx="14" fill="${F}"/><rect x="72" y="84" width="66" height="16" rx="8" fill="${b}"/><rect x="70" y="148" width="70" height="30" rx="4" fill="${b}"/>${lab(88,155,34,15,10)}`,
-   helmet:`<path d="M38 122Q36 52 108 44Q168 42 176 108L180 138 136 146 126 172H74Q44 160 38 122Z" fill="${a}"/><path d="M92 46 188 58 182 78 112 72Z" fill="${b}"/><path d="M58 98Q86 86 124 92L122 122Q86 126 60 118Z" fill="${D}"/><path d="M126 146 180 138 172 160 126 172Z" fill="${b}"/><path d="M140 152H166M138 160H162" stroke="${L}" stroke-width="2.5"/>${lab(66,134,40,15,10)}`,
-   boots:`<path d="M66 24H134V118L170 138Q182 156 170 172H62Q54 160 60 138Z" fill="${a}"/><path d="M134 120 170 138Q180 152 174 168H134Z" fill="${b}"/><rect x="56" y="166" width="120" height="12" rx="3" fill="${D}"/><rect x="62" y="42" width="76" height="11" fill="${b}"/><rect x="62" y="72" width="76" height="11" fill="${b}"/><rect x="62" y="102" width="76" height="11" fill="${b}"/><rect x="118" y="40" width="16" height="15" rx="2" fill="#c9ccd1"/><rect x="118" y="70" width="16" height="15" rx="2" fill="#c9ccd1"/><rect x="118" y="100" width="16" height="15" rx="2" fill="#c9ccd1"/>${lab(74,128,34,14,9)}`,
-   goggles:`<rect x="12" y="86" width="176" height="26" fill="${F}"/><path d="M12 92H188M12 106H188" ${st}/><rect x="40" y="64" width="120" height="70" rx="30" fill="${b==='#16130f'?'#26221d':b}"/><rect x="50" y="74" width="100" height="48" rx="22" fill="url(#${k}l)"/><path d="M60 84Q80 78 96 82" stroke="#fff" stroke-width="3" opacity=".5" fill="none"/>`,
-   chest:`<path d="M58 28H142L164 60 152 124Q100 156 48 124L36 60Z" fill="${b}"/><path d="M70 42H130L140 68 132 112Q100 130 68 112L60 68Z" fill="${a}"/><path d="M100 46V120M66 78H134" stroke="${D}" stroke-width="3" opacity=".4"/><path d="M36 60 20 90M164 60 180 90" stroke="${D}" stroke-width="8" stroke-linecap="round"/>${lab(84,58,32,13,8)}`,
+   hoodie:`<path d="M60 52 28 148 48 156 74 96Z" fill="${F}"/><path d="M140 52 172 148 152 156 126 96Z" fill="${F}"/><path d="M28 148 48 156 44 168 24 160Z" fill="${b}"/><path d="M172 148 152 156 156 168 176 160Z" fill="${b}"/><path d="M60 52Q100 40 140 52L148 176H52Z" fill="${F}"/><path d="M72 54Q70 18 100 16Q130 18 128 54Q100 66 72 54Z" fill="${b}"/><path d="M84 50Q86 28 100 28Q114 28 116 50Q100 58 84 50Z" fill="${D}" opacity=".55"/><path d="M93 58V86M107 58V86" stroke="${L}" stroke-width="2.5" stroke-linecap="round"/><path d="M70 124H130L138 160H62Z" fill="${b}"/><path d="M73 128H127" ${st}/><rect x="52" y="166" width="96" height="10" fill="${b}"/>${lab(86,98,28,14,9)}`,
    beanie:`<circle cx="100" cy="46" r="17" fill="${b}"/><path d="M48 132Q48 56 100 56Q152 56 152 132Z" fill="${F}"/><rect x="42" y="120" width="116" height="40" rx="6" fill="${b}"/><path d="M48 128V152M60 128V152M72 128V152M128 128V152M140 128V152M152 128V152" stroke="#000" opacity=".25" stroke-width="3"/>${lab(84,130,32,18,11)}`
   };
   return `<svg viewBox="0 0 200 200" role="img" aria-label="${esc(c.n)}">${defs}${s[t]}</svg>`;
@@ -408,30 +373,16 @@ $('heroArt').innerHTML=art('jersey','red');
  $('pines').innerHTML=`<path d="${d}" fill="#20372b"/><rect y="84" width="1200" height="6" fill="#20372b"/>`;}
 
 /* nav + categories */
-let cat='all',ci={},open=null,qv='';
-$('nav').innerHTML=`<a href="#shop" data-c="all">All gear</a>`+CATS.map(([k,n])=>`<a href="#shop" data-c="${k}">${n}</a>`).join('');
-$('fShop').innerHTML=CATS.map(([k,n])=>`<li><a href="#shop" data-c="${k}">${n}</a></li>`).join('');
-const catKey={jersey:'red',pants:'spruce',gloves:'blaze',helmet:'red',boots:'bark',goggles:'blaze',chest:'black',beanie:'spruce'};
-$('cats').innerHTML=CATS.map(([k,n])=>`<button class="cat" data-c="${k}" aria-pressed="false">${art(k,catKey[k])}${n}</button>`).join('');
-document.addEventListener('click',e=>{const el=e.target.closest('[data-c]');if(!el)return;const c=el.dataset.c;cat=(el.classList.contains('cat')&&cat===c)?'all':c;render()});
+let ci={},open=null;
+const NAV=['Shirt','Pants','Hoodie','Gloves','Beanie'];
+$('nav').innerHTML=P.map((p,i)=>`<a href="#p-${p.id}">${NAV[i]}</a>`).join('')+`<a href="#kit">Build a kit</a>`;
+$('fShop').innerHTML=P.map(p=>`<li><a href="#p-${p.id}">${p.n}</a></li>`).join('')+`<li><a href="#kit">Build a kit</a></li>`;
 
 /* grid */
-function list(){
-  let r=P.filter(p=>(cat==='all'||p.t===cat)&&(!qv||(p.n+' '+p.d).toLowerCase().includes(qv)));
-  const s=$('sort').value;
-  if(s==='lo')r=[...r].sort((a,b)=>a.pr-b.pr);
-  if(s==='hi')r=[...r].sort((a,b)=>b.pr-a.pr);
-  if(s==='az')r=[...r].sort((a,b)=>a.n.localeCompare(b.n));
-  return r;
-}
 function render(){
-  const r=list(),name=cat==='all'?'The 27 collection':CATS.find(c=>c[0]===cat)[1];
-  $('shopTitle').textContent=name;
-  $('count').textContent=r.length+(r.length===1?' product':' products');
-  document.querySelectorAll('.cat').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===cat));
-  $('grid').innerHTML=r.length?r.map(p=>{
+  $('grid').innerHTML=P.map(p=>{
     const k=ci[p.id]||0,cw=p.c[k];
-    return `<article class="card${open===p.id?' open':''}" data-id="${p.id}">
+    return `<article class="card${open===p.id?' open':''}" data-id="${p.id}" id="p-${p.id}">
       <div class="pic">${p.b?`<span class="badge${p.b==='Kit deal'?' kit':''}">${p.b}</span>`:''}${art(p.t,cw)}
         <div class="sizes"><p><span>Choose a size</span><button data-x>Cancel</button></p><div class="opts">${SZ[p.s].map(z=>`<button data-size="${z}">${z}</button>`).join('')}</div></div>
       </div>
@@ -440,7 +391,7 @@ function render(){
         <p class="sub">${p.d}</p>
         <div class="sw">${p.c.map((c,i)=>`<button data-sw="${i}" aria-label="${C[c].n}" aria-pressed="${i===k}" style="background:${C[c].a}"></button>`).join('')}<span>${C[cw].n}</span></div>
         <button class="add" data-add>${SZ[p.s].length===1?'Add to cart':'Choose size'}</button>
-      </div></article>`}).join(''):`<div class="empty"><h3>No gear matches “${esc(qv)}”</h3><p>Try a shorter search or <button class="add" style="width:auto;padding:0 16px" data-c="all">show all gear</button></p></div>`;
+      </div></article>`}).join('');
 }
 $('grid').addEventListener('click',e=>{
   const card=e.target.closest('.card');if(!card)return;const id=card.dataset.id,p=P.find(x=>x.id===id),t=e.target;
@@ -449,12 +400,10 @@ $('grid').addEventListener('click',e=>{
   if(t.hasAttribute('data-x')){open=null;render();return}
   if(t.dataset.size){add(id,ci[id]||0,t.dataset.size);open=null;render()}
 });
-$('sort').addEventListener('change',render);
-$('q').addEventListener('input',e=>{qv=e.target.value.trim().toLowerCase();render()});
 
 /* cart */
 let cart=[];
-try{cart=JSON.parse(localStorage.getItem('grus-cart')||'[]')}catch(e){cart=[]}
+try{cart=JSON.parse(localStorage.getItem('grus-cart')||'[]').filter(x=>P.some(p=>p.id===x.id))}catch(e){cart=[]}
 const save=()=>{try{localStorage.setItem('grus-cart',JSON.stringify(cart))}catch(e){}};
 const price=it=>P.find(p=>p.id===it.id).pr*(it.kit?.85:1);
 function add(id,c,size,kit){
@@ -470,7 +419,7 @@ function drawCart(){
   $('items').innerHTML=cart.length?cart.map((x,i)=>{const p=P.find(q=>q.id===x.id),cw=p.c[x.c];
     return `<div class="it" data-i="${i}"><div class="th">${art(p.t,cw)}</div><div><h3>${p.n}</h3><p>${C[cw].n}, size ${esc(x.size)}${x.kit?', kit price':''}</p>
     <div class="qty"><button data-q="-1" aria-label="Fewer">−</button><span>${x.q}</span><button data-q="1" aria-label="More">+</button></div> <button class="rm" data-rm>Remove</button></div>
-    <div class="lp">${eur(price(x)*x.q)}</div></div>`}).join(''):`<div class="empty" style="margin-top:12px"><h3>Your cart is empty</h3><p>Start with the 27 collection or build a matching kit.</p><a class="btn solid" href="#shop" data-close>Shop gear</a></div>`;
+    <div class="lp">${eur(price(x)*x.q)}</div></div>`}).join(''):`<div class="empty" style="margin-top:12px"><h3>Your cart is empty</h3><p>Start with one of the five pieces or build a matching kit.</p><a class="btn solid" href="#shop" data-close>Shop gear</a></div>`;
   $('checkout').disabled=!cart.length;
 }
 $('items').addEventListener('click',e=>{
@@ -520,9 +469,9 @@ const ico={
 };
 const sv=k=>`<svg class="ico" viewBox="0 0 48 48" aria-hidden="true">${ico[k]}</svg>`;
 $('tech').innerHTML=[
- ['knee','1000D Cordura knees','Double-layer panels where boots and seat rub through ordinary pants in a single season.'],
+ ['knee','1000D Cordura knees','Double-layer panels where boots and the seat rub through ordinary pants in a single season.'],
  ['vent','Laser-cut venting','Perforated sleeves and side panels dump heat on long, slow technical climbs.'],
- ['stretch','Four-way stretch','The flannel look is printed on a light race fabric, so it moves like a jersey, not a shirt.'],
+ ['stretch','Four-way stretch','The flannel look is printed on a light race fabric, so it moves like a race top, not a work shirt.'],
  ['saw','Triple-stitched seams','Main seams are stitched three times, the same way heavy work trousers are made.']
 ].map(([i,h,p])=>`<article>${sv(i)}<h3>${h}</h3><p>${p}</p></article>`).join('');
 $('sizeRows').innerHTML=[['XS','84–89','70–74','28'],['S','89–96','74–79','30'],['M','96–103','79–84','32'],['L','103–110','84–91','34'],['XL','110–118','91–99','36'],['XXL','118–126','99–107','38']]
@@ -530,7 +479,7 @@ $('sizeRows').innerHTML=[['XS','84–89','70–74','28'],['S','89–96','74–79
 $('svc').innerHTML=[
  ['truck','Free shipping over €150','Orders leave the warehouse within one working day. Delivery to parcel lockers across the Baltics and Nordics.'],
  ['back','30-day returns','Send back unworn gear with tags attached for a full refund or a different size.'],
- ['crash','Crash replacement','Wrecked a Grus helmet or boots in your first year? Get 40% off the replacement.']
+ ['crash','Two-year warranty','Seams, zips and closures are covered for two years. If one fails, we repair or replace it.']
 ].map(([i,h,p])=>`<div>${sv(i).replace('class="ico"','')}<div><h3>${h}</h3><p>${p}</p></div></div>`).join('');
 
 /* newsletter */
